@@ -1,0 +1,49 @@
+{
+  "schemas": {
+    "bookings": {
+      "id": "string",
+      "packageId": "string",
+      "packageName": "string",
+      "packagePrice": "number",
+      "travelerName": "string",
+      "travelerEmail": "string",
+      "travelerPhone": "string",
+      "departureDate": "string",
+      "numberOfTravelers": "number",
+      "addons": "array",
+      "totalPrice": "number",
+      "status": "string",
+      "bookingDate": "string",
+      "notes": "string"
+    },
+    "reviews": {
+      "id": "string",
+      "bookingId": "string",
+      "packageId": "string",
+      "packageName": "string",
+      "travelerName": "string",
+      "rating": "number",
+      "comment": "string",
+      "reviewDate": "string"
+    },
+    "subscribers": {
+      "id": "string",
+      "email": "string",
+      "subscribedAt": "string"
+    }
+  },
+  "rules": {
+    "bookings": {
+      "read": "true",
+      "write": "true"
+    },
+    "reviews": {
+      "read": "true",
+      "write": "true"
+    },
+    "subscribers": {
+      "read": "true",
+      "write": "true"
+    }
+  }
+}

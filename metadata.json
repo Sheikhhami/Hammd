@@ -1,0 +1,6 @@
+{
+  "name": "Naran Travellers",
+  "description": "An premium travel-booking and exploration experience for Kaghan Valley, Siri Paye, Saif-ul-Malook, and custom mountain excursions since 1997.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

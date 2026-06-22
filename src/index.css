@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Libre Caslon Text", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  
+  --color-primary-brand: #001827;
+  --color-primary-container: #0f2d40;
+  --color-secondary-brand: #256a54;
+  --color-secondary-container: #a9eed2;
+  --color-peak-sunrise: #f59e0b;
+  --color-peak-sunrise-hover: #d97706;
+  --color-bg-light: #f9f9ff;
+  --color-on-surface: #111c2c;
+  --color-on-surface-variant: #42474c;
+  --color-inverse-surface: #263142;
+  --color-outline-variant: #c3c7cd;
+}
+
+/* Custom visual styles and scrollbar overrides */
+.glass-nav {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(0, 24, 39, 0.08);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.card-shadow {
+  box-shadow: 0px 10px 30px rgba(15, 45, 64, 0.05);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes subtle-pulse-shadow {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 106, 84, 0.6);
+    transform: scale(1);
+  }
+  50% {
+    box-shadow: 0 0 0 12px rgba(37, 106, 84, 0);
+    transform: scale(1.05);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 106, 84, 0);
+    transform: scale(1);
+  }
+}
+
+.animate-subtle-pulse {
+  animation: subtle-pulse-shadow 2.5s infinite;
+}
